@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Katje Horoscope</title>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Outfit:wght@300;400;600&family=JetBrains+Mono&display=swap');
+      
+      :root {
+        --bg-main: #0c0c0e;
+        --bg-panel: #141417;
+        --bg-header: #1a1a1e;
+        --accent: #d4af37; /* Gold */
+        --text-main: #e2e2e2;
+        --text-dim: #888888;
+        --success: #22c55e;
+        --error: #ef4444;
+        --warning: #f59e0b;
+        --info: #3b82f6;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg-main);
+        color: var(--text-main);
+        font-family: 'Playfair Display', serif;
+        font-size: 18px; 
+        overflow: hidden;
+      }
+
+      /* Labels and secondary text */
+      .label-sans {
+        font-family: 'Outfit', sans-serif;
+        text-transform: uppercase;
+        letter-spacing: 0.25em;
+        font-size: 0.7rem;
+        font-weight: 600;
+        opacity: 0.7;
+      }
+
+      /* Markdown overrides */
+      .markdown-body {
+        font-family: 'Playfair Display', serif;
+      }
+      .markdown-body h1 { 
+        font-size: 3.5rem; 
+        font-weight: 900; 
+        font-style: italic; 
+        color: var(--accent);
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        margin-bottom: 2rem;
+      }
+      .markdown-body p::first-letter {
+        font-size: 3rem;
+        float: left;
+        line-height: 1;
+        margin-right: 0.5rem;
+        font-weight: 700;
+        color: var(--accent);
+      }
+      
+      /* Tree view indentation */
+      .tree-node { margin-left: 1.5rem; border-left: 1px solid rgba(212, 175, 55, 0.1); }
+      
+      /* Scrollbar theme */
+      ::-webkit-scrollbar { width: 4px; height: 4px; }
+      ::-webkit-scrollbar-track { background: var(--bg-main); }
+      ::-webkit-scrollbar-thumb { background: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
